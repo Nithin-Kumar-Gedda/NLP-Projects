@@ -1,0 +1,29 @@
+# Virtual environments
+nlp_venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Large model files
+*.pt
+*.pth
+*.h5
+*.bin
+
+# Data files
+data/
+datasets/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log

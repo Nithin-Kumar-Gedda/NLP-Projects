@@ -1,0 +1,6 @@
+torch
+transformers
+requests
+numpy
+pandas
+beautifulsoup4
