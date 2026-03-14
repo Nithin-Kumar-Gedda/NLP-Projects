@@ -1,5 +1,6 @@
 # Virtual environments
 nlp_venv/
+.nlp/
 venv/
 env/
 
