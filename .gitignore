@@ -1,8 +1,12 @@
 # Virtual environments
-nlp_venv/
 .nlp/
 venv/
 env/
+__pycache__/
+*.dll
+*.pt
+*.pth
+*.bin
 
 # Python cache
 __pycache__/
